@@ -23,3 +23,20 @@ contrário disso:
 
 O primeiro dígito do CPF é 7
 """
+cpf = '74682489070'
+cpf1 = int(cpf[0]) * 10 
+cfp2 = int(cpf[1]) * 9
+cfp3 = int(cpf[2]) * 8
+cfp4 = int(cpf[3]) * 7
+cfp5 = int(cpf[4]) * 6
+cfp6 = int(cpf[5]) * 5
+cfp7 = int(cpf[6]) * 4
+cfp8 = int(cpf[7]) * 3
+cfp9 = int(cpf[8]) * 2
+
+soma = cpf1 + cfp2 + cfp3 + cfp4 + cfp5 + cfp6 + cfp7 +cfp8 + cfp9
+
+soma_x_10 = int(soma) * 10
+
+resto_soma = soma_x_10 % 11 
+print(resto_soma)
